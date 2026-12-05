@@ -152,17 +152,14 @@ tr:last-child td{border-bottom:0}
 .note{font-size:.9rem;color:var(--muted);margin-top:12px}
 
 /* location */
-.loc{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.map-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--sea-soft);position:relative;aspect-ratio:4/3;max-width:100%}
-.map-card svg{width:100%;height:100%;display:block}
-.map-card .map-btns{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-wrap:wrap;gap:8px}
+.loc{max-width:760px}
+.map-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 dl.info{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin:0}
 dl.info dt{color:var(--muted);font-size:.9rem}
 dl.info dd{margin:0;font-weight:500;min-width:0}
 .route{margin-top:24px;display:flex;flex-direction:column;gap:12px}
 .route div{display:flex;gap:12px}
 .route b{font-family:var(--font-display);font-weight:500;color:var(--sea);min-width:84px;font-size:.9rem;padding-top:2px}
-@media (max-width:860px){.loc{grid-template-columns:1fr}}
 
 /* faq */
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px}
@@ -319,29 +316,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <dt>Адреса</dt><dd>Затока, ділянка № 353б, Одеська обл., 67772</dd>
           <dt>Як знайти</dt><dd>Вулиць тут немає, лише номери ділянок. Відкрийте нас у Google Картах або зателефонуйте, і ми підкажемо дорогу.</dd>
         </dl>
+        <span class="map-btns"><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.123332,30.508291" target="_blank" rel="noopener">Маршрут</a><a class="btn btn-ghost" href="https://maps.google.com/?cid=1635036774361197719" target="_blank" rel="noopener">Ми на Google Картах</a></span>
         <div class="route">
           <div><b>Авто</b><p>З Одеси близько 60 км на південь, у бік Білгорода-Дністровського. У Затоці їдьте автошляхом Р70 до бульвару Золотий берег, де ринок «Лиманський» і супермаркет «Таврія В». Ми навпроти бази відпочинку «Мікрон». Найпростіше натиснути «Маршрут»: навігатор приведе до будинку. Парковка у дворі.</p></div>
           <div><b>Без авто</b><p>До Одеси потягом. Далі приміська маршрутка № 601 до Кароліно-Бугаза з автостанції «Старосінна» (платформи 15–17). Вона ходить щодня, орієнтовно з 05:20 до 19:20, кожні 20–30 хвилин; у дорозі від 50 хвилин до півтори години. Інший варіант — маршрутка № 534 Одеса – Затока. Розклад уточнюйте в перевізника. Де вийти і як дійти до нас, підкажемо телефоном.</p></div>
           <div><b>До моря</b><p>10 хвилин пішки, повз кафе «Папа де море».</p></div>
           <div><b>Поруч</b><p>Супермаркет «Таврія В» з аптекою та ринок «Лиманський» на бульварі Золотий берег, за 20 хвилин від нас. Кафе із самообслуговуванням є на території бази «Золотий Лев».</p></div>
         </div>
-      </div>
-      <div class="map-card">
-        <svg viewBox="0 0 400 300" role="img" aria-label="Схема: будинок між лиманом і морем">
-          <rect width="400" height="300" fill="var(--sand)"/>
-          <path d="M0 0H110C95 80 120 160 95 300H0Z" fill="var(--sea-soft)"/>
-          <path d="M300 0H400V300H330C350 200 290 110 300 0Z" fill="var(--sea-soft)"/>
-          <path d="M150 0C140 100 160 200 150 300" stroke="var(--line)" stroke-width="10" fill="none"/>
-          <text x="20" y="40" fill="var(--sea)" font-family="Montserrat, sans-serif" font-size="13" font-weight="700">Дністровський</text>
-          <text x="20" y="57" fill="var(--sea)" font-family="Montserrat, sans-serif" font-size="13" font-weight="700">лиман</text>
-          <text x="318" y="40" fill="var(--sea)" font-family="Montserrat, sans-serif" font-size="13" font-weight="700">Чорне</text>
-          <text x="318" y="57" fill="var(--sea)" font-family="Montserrat, sans-serif" font-size="13" font-weight="700">море</text>
-          <text x="160" y="290" fill="var(--muted)" font-family="Montserrat, sans-serif" font-size="11">Р70</text>
-          <circle cx="235" cy="140" r="20" fill="var(--grape)" opacity=".18"/>
-          <circle cx="235" cy="140" r="9" fill="var(--grape)"/>
-          <text x="222" y="178" fill="var(--ink)" font-family="Marck Script, cursive" font-size="20">Ізюмінка</text>
-        </svg>
-        <span class="map-btns"><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.123332,30.508291" target="_blank" rel="noopener">Маршрут</a><a class="btn btn-ghost" href="https://maps.google.com/?cid=1635036774361197719" target="_blank" rel="noopener">Ми на Google Картах</a></span>
       </div>
     </div>
   </section>
